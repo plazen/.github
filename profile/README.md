@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/226096442?s=200&v=4" alt="Plazen Logo" height="120">
+  <img src="https://www.plazen.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo2.c770f2f5.png&w=256&q=75" alt="Plazen Logo" height="120">
   <h1 align="center">Plazen</h1>
   <p align="center">
     Building intelligent tools to reduce the mental load of modern life.
